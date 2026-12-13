@@ -3,5 +3,8 @@
   "versionName": "1.0.2",
   "apkUrl": "https://github.com/OWNER/REPO/releases/download/v1.0.3/app-release.apk",
   "changelog": "修复若干问题",
-  "force": false
+  "force": false,
+  "bgUrl": "https://id5ymeymuqq5fk.1yunpan.com/1.jpg",
+  "bgVersion": "20261213",
+  "announcement": "本应用不予公开，自用。"
 }
